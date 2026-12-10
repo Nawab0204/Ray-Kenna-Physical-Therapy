@@ -1,0 +1,6 @@
+{
+  "name": "Ray Kenna Physical Therapy",
+  "description": "Personalised physical therapy, shockwave therapy, dry needling, remedial massage, and sports injury rehabilitation in Letterkenny, County Donegal, Ireland.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --rk-marine: #071E34;
+    --rk-azure: #0A5C99;
+    --rk-teal: #0D9488;
+    --rk-mint: #16A34A;
+    --rk-ice: #F7FAFC;
+    --rk-mist: #EEF5FA;
+    --rk-white: #FFFFFF;
+    --rk-slate: #475569;
+  }
+
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    color: #071E34;
+    background-color: #F7FAFC;
+  }
+
+  body {
+    background-color: #F7FAFC;
+    background-image:
+      radial-gradient(ellipse 90% 50% at 50% -10%, rgba(10, 92, 153, 0.065), transparent 70%),
+      radial-gradient(ellipse 65% 45% at 95% 25%, rgba(13, 148, 136, 0.055), transparent 65%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #0A5C99;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
