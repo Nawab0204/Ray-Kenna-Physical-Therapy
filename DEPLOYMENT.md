@@ -14,7 +14,7 @@
 - **Framework preset**: Vite (or None)
 - **Build command**: `npm run build`
 - **Build output directory**: `dist`
-- **SPA & API Support**: Included via `public/_redirects`, `public/_headers`, and `functions/` (`api/enquiries`, `api/reviews/google`, `api/public/clinic-data`, `sitemap.xml`, `robots.txt`, `llms.txt`).
+- **SPA & API Support**: Static `dist/` serves cleanly on Cloudflare Workers/Pages (with `public/_headers` and `functions/` for `api/enquiries`, `api/reviews/google`, `api/public/clinic-data`, `sitemap.xml`, `robots.txt`, `llms.txt`).
 - **Optional Cloudflare Env Vars**: `GOOGLE_PLACES_API_KEY`, `GOOGLE_PLACE_ID`, `ENQUIRY_WEBHOOK_URL`, `VITE_GOOGLE_MAPS_EMBED_KEY`, `VITE_GA4_MEASUREMENT_ID`.
 
 ## 3. Integrations Requiring Clinic Credentials (`.env.example`)
